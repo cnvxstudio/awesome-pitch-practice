@@ -25,6 +25,7 @@ Maintained by **cnvxstudio for AI Voice Coach**. This is an affiliated resource 
 | View sung or played notes on a piano layout | [Singing Carrots Pitch Monitor](https://singingcarrots.com/pitch-monitor) | A vocal pitch display; the page includes a login requirement for continued use. |
 | Check the tuning of an instrument note | [Musicca Online Tuner](https://www.musicca.com/tuner) | Microphone-based tuning feedback showing whether a note is high, low, or in tune. |
 | Explore how sounds look in a frequency display | [Chrome Music Lab: Spectrogram](https://musiclab.chromeexperiments.com/Spectrogram/) | An interactive experiment with microphone input and example sounds; not a singing score. |
+| Sing or play along with a song in a more comfortable key, or slow it down to practise | [TransposeAny](https://www.transposeany.com) | Free Chrome extension for YouTube, Instagram Reels and the Spotify web player: change key up to 12 semitones with tempo unchanged, slow down from 25% to 200% with pitch unchanged, plus live chords and loops. Audio is processed locally; no account. |
 
 These resources serve different purposes. The table does not imply that one tool is more accurate than another. Check each service's current access terms before use.
 
