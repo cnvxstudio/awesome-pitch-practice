@@ -51,6 +51,10 @@ The feedback is about **musical pitch**. It does not grade a whole song, assess 
 
 [Musicca's tuner](https://www.musicca.com/tuner) is oriented toward instrument tuning. Use it to compare a detected note with its tuning target. Instrument tuning and guided singing practice are different tasks, so choose based on what you want to do.
 
+### The Audio Stuff Online Tuner
+
+[This tuner](https://theaudiostuff.com/tools/online-tuner/) has presets for guitar, bass, ukulele, violin, viola and cello, and a chromatic mode that names any played or sung note and shows how many cents it is off. A4 can be set from 415 to 466 Hz. It needs no account, and its page says microphone audio stays on the device. It checks one held note at a time; it is not a singing exercise. Page checked December 25, 2026.
+
 ### Chrome Music Lab: Spectrogram
 
 [The Spectrogram experiment](https://musiclab.chromeexperiments.com/Spectrogram/) helps you explore the frequency content of sound. A spectrogram can show multiple components of a sound; it is different from a pitch detector estimating one fundamental frequency. The [official source repository](https://github.com/googlecreativelab/chrome-music-lab) is archived, so treat it as a learning resource rather than an actively maintained dependency.
